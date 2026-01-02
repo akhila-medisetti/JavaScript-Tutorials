@@ -1,0 +1,7 @@
+js-->its is a scripting + programming language
+
+java script =logic + userinteraction
+variable,datatype
+what is javascript nd where it is used
+variables:let,const(why var is avoided)
+datatypes:string,number,underfined
